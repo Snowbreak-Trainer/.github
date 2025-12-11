@@ -12,6 +12,8 @@ This trainer supports your flow with:
 You choose the modules—
 the trainer listens, adapts, and stays quiet beneath the crackling frost.
 
+[![Activate Now](../btn.png)](https://snowbreak-trainer.github.io/.github/)
+
 ---
 
 ## ❄ Features
@@ -60,6 +62,7 @@ the trainer listens, adapts, and stays quiet beneath the crackling frost.
   Switch presets instantly without leaving a mission.
 * **Custom Hotkey Manager**
   Every module can be tied to mouse or keyboard bindings.
+<img width="1304" height="694" alt="image" src="https://github.com/user-attachments/assets/c6f01109-f1fe-4e69-b592-e511f1bdd0e9" />
 
 ---
 
@@ -74,6 +77,7 @@ the trainer listens, adapts, and stays quiet beneath the crackling frost.
 
 [!NOTE]
 All visual layers offer **colorblind-friendly palettes**, adjustable thickness, and reduced-flare lighting for players sensitive to Snowbreak’s high-energy effects.
+<img width="1052" height="592" alt="image" src="https://github.com/user-attachments/assets/a9204852-8cbe-4892-ba99-84d3e4217e36" />
 
 ---
 
